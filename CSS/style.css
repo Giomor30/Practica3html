@@ -1,4 +1,78 @@
+html {
+    box-sizing: border-box;
+}
+
+*, *:before, *:after{
+    box-sizing: inherit;
+}
+
+
+
 body {
     font-family: "Nunito", sans-serif;
   font-optical-sizing: auto;
+}
+
+.container {
+    width: 80%;
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bg-header {
+    background-image: url(../assets/images/fondo.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 18.75em;
+}
+
+.bg-navbar {
+    background-color: rgba(0, 0, 0, 0.157);
+    padding: 1.5em 0;
+}
+
+.navbar-brand img {
+    width: 2.5em;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-decoration: none;
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 1em;
+    font-weight: 600;
+}
+
+.navbar-nav {
+    background-color: rgba(0, 0, 0, 0.35);
+    padding: 1em;
+    border-radius: 0.5em;
+
+}
+
+.nav-link {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+    padding: 0.5em;
+
+}
+
+.nav-link:hover {
+    background-color: white;
+    color: black;
+    border-radius: 0.5em;
 }
