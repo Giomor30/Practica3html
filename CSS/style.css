@@ -76,3 +76,80 @@ body {
     color: black;
     border-radius: 0.5em;
 }
+
+/* Estilos de la tienda y otras partes ejje*/
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.5em;
+    margin: 0 0.2em;
+    border-radius: 0.5em;
+
+   
+}
+
+.btn-primary {
+    color: white;
+    background-color: aquamarine;
+}
+
+.btn-secondary {
+    color: white;
+    background-color: aqua
+}
+.btn-danger {
+    color: white;
+    background-color: red;
+}
+
+.btn-info {
+    color: white;
+    background-color: #e2f2c9
+}
+
+.btn-dark {
+    color: white;
+    background-color: #2f2e2e
+}
+
+main {
+    background-color: white;
+    margin-top: -2rem;
+    border-radius: 0.5em;
+    padding: 0.3em
+}
+
+.main-title {
+    text-align: center;
+    text-transform: uppercase;
+}   
+
+.card {
+    display: flex;
+    background-color: #a6464e;
+    color: white;
+    overflow: hidden;
+    border-radius: 0.5em;
+    margin-bottom: 1em;
+
+}
+.card-img {
+    width: 60%;
+}
+
+.card-body {
+    padding: 1em;
+    width: 40%;
+}
+
+.card-body h5 {
+    font-size: 1.5rem;
+    margin: 1em 0;
+    font-weight: 500;
+}
+
+.card-body p {
+    font-weight: 300;
+   
+}
